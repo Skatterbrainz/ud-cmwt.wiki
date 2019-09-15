@@ -1,14 +1,18 @@
 # High-Level Road Map Plan
 
-## Simple Read Access
+## Read Objects / No Linking
 
+* Active Directory, Azure AD, Configuration Manager
 * 0.0.4 (released)
 
-## Deeper Read Access
+## Read Objects / Cross-Linking
 
+* Active Directory, Azure AD, Configuration Manager, SQL Server
 * 0.0.5 (released)
 * 0.0.6 (released)
+* Add WMI and File Systems
+* 0.0.7 
 
-## Modify Access
+## Modify Objects
 
-* 0.0.7
+* 0.0.8
