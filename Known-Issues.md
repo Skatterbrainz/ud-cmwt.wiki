@@ -5,6 +5,7 @@
 ## Active Directory
 
 * Offline or Workgroup machines may have trouble connecting without a fast VPN connection.
+* Page error: _Exception calling "GetCurrentDomain" with "0" argument(s): "Current security context is not associated with an Active Directory domain or forest."_ = The UD-CMWT host, or user context on which it is running, is not joined to an AD domain.
 
 ## Configuration Manager
 
