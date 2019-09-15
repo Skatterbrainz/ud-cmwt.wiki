@@ -42,6 +42,8 @@ The ```Set-CmwtConfigJson``` function prompts for the names of SMSProvider host 
 Set-CmwtConfigJson -SmsProvider "CM01" -SqlHost "CM01" -SiteCode "P01"
 ```
 
+You can enter NetBIOS or FQDN names for SmsProvider and SqlHost, whichever you prefer.
+
 In addition to the above parameters, you can also override the default TCP port 8081 assignment, by including the -Port parameter, such as ```-Port 8080```.
 
 ### Azure AD Credentials
