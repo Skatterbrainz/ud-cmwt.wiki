@@ -27,4 +27,35 @@ This module also installs the following dependent modules:
 * AdsiPS
 * MSOnline
 
-Thank you for clicking on this link!
+## Initial Setup and Configuration
+
+After installing the PowerShell module, there are still a few steps required to prepare for the first launch of UD-CMWT.
+
+* Configure Server Connection settings for Configuration Manager and SQL Server
+* Configure Credentials for AzureAD
+
+### Server Connection Settings
+
+The ```Set-CmwtConfigJson``` function prompts for the names of SMSProvider host server and the ConfigMgr site code, and stores that in a JSON file.  The following example shows how to use this (replace server name and site code to suit your environment).
+
+```powershell
+Set-CmwtConfigJson -SmsProvider "CM01" -SqlHost "CM01" -SiteCode "P01"
+```
+
+In addition to the above parameters, you can also override the default TCP port 8081 assignment, by including the -Port parameter, such as ```-Port 8080```.
+
+### Azure AD Credentials
+
+The ```Export-CmwtCredentials``` function prompts for an AzureAD account and password to use for reading information out of your AzureAD/Office365 tenant.
+
+```powershell
+Export-CmwtCredential
+```
+
+When invoked, this will present a standard PowerShell Credential prompt (username and password).  It will then convert the information to a JSON file.  The password is converted to a SecureString.
+
+Note: If the target JSON file already exists, you will see a warning message that it could not be overwritten.  To force an update, simply add the -Force parameter:
+
+```powershell
+Export-CmwtCredential -Force
+```
